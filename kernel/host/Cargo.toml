@@ -1,0 +1,15 @@
+[package]
+name = "moos-host"
+description = "Host backend: the core running on Linux against real files, for tests and tooling."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+moos-abi = { path = "../abi" }
+moos-core = { path = "../core" }
+moos-vfs = { path = "../vfs" }
+moos-personality = { path = "../personality" }
+moos-image = { path = "../image" }
+moos-loader = { path = "../loader" }

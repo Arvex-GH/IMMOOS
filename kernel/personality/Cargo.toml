@@ -1,0 +1,13 @@
+[package]
+name = "moos-personality"
+description = "Linux, Windows and Darwin calling conventions lowered onto the one MOOS core surface."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+moos-abi = { path = "../abi" }
+moos-core = { path = "../core" }
+moos-image = { path = "../image" }
+moos-vfs = { path = "../vfs" }

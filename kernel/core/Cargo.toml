@@ -1,0 +1,11 @@
+[package]
+name = "moos-core"
+description = "The MOOS kernel core: objects, handles, processes, scheduler, and the call surface."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+moos-abi = { path = "../abi" }
+moos-vfs = { path = "../vfs" }

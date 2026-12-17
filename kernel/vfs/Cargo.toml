@@ -1,0 +1,10 @@
+[package]
+name = "moos-vfs"
+description = "One namespace, three path dialects: the single tree every personality is a view over."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+moos-abi = { path = "../abi" }

@@ -1,0 +1,7 @@
+[package]
+name = "moos-abi"
+description = "MOOS core ABI: the single syscall surface that every personality lowers to."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true

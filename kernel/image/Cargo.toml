@@ -1,0 +1,10 @@
+[package]
+name = "moos-image"
+description = "Executable image parsing: ELF64, PE32+, Mach-O (thin and universal)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+moos-abi = { path = "../abi" }

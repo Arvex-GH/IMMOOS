@@ -1,0 +1,20 @@
+[package]
+name = "moosctl"
+description = "Inspection and test tool for the MOOS core."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "moosctl"
+path = "src/main.rs"
+
+[dependencies]
+moos-abi = { path = "../../kernel/abi" }
+moos-core = { path = "../../kernel/core" }
+moos-host = { path = "../../kernel/host" }
+moos-image = { path = "../../kernel/image" }
+moos-loader = { path = "../../kernel/loader" }
+moos-personality = { path = "../../kernel/personality" }
+moos-vfs = { path = "../../kernel/vfs" }
